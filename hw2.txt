@@ -1,4 +1,4 @@
 Homework 2
 
-          -> E
+          -> E -> F
 A -> B -> C
